@@ -1,0 +1,1 @@
+![image](https://github.com/IzabelleCr/Banco_De_Dados_Cinema/assets/137725855/823d4127-cfd4-47fa-ac75-f801746ec337)
